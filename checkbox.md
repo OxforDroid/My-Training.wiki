@@ -12,4 +12,4 @@
                 <span style="color: #333333">}</span>
             <span style="color: #333333">});</span>
 </pre></td></tr></table></div>
-чек бокс для обработки
+
